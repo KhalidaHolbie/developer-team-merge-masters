@@ -29,3 +29,8 @@ Our mission is to build strong version control and teamwork skills by following 
 - **Collaboration:** we support each other and share knowledge.
 - **Quality:** every change is reviewed before merging.
 - **Responsibility:** each member owns their contribution.
+
+## Getting Started
+1. Clone the repository.
+2. Create your own feature branch.
+3. Make your changes and open a Pull Request.
